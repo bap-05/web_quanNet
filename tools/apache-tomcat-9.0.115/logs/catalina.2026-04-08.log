@@ -1,0 +1,375 @@
+08-Apr-2026 18:41:27.894 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.115
+08-Apr-2026 18:41:27.913 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 21 2026 08:17:26 UTC
+08-Apr-2026 18:41:27.914 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.115.0
+08-Apr-2026 18:41:27.915 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 10
+08-Apr-2026 18:41:27.916 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+08-Apr-2026 18:41:27.918 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+08-Apr-2026 18:41:27.919 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             D:\java
+08-Apr-2026 18:41:27.920 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.8+9-LTS
+08-Apr-2026 18:41:27.920 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+08-Apr-2026 18:41:27.920 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115
+08-Apr-2026 18:41:27.921 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115
+08-Apr-2026 18:41:28.178 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+08-Apr-2026 18:41:28.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+08-Apr-2026 18:41:28.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+08-Apr-2026 18:41:28.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+08-Apr-2026 18:41:28.181 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+08-Apr-2026 18:41:28.182 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+08-Apr-2026 18:41:28.183 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+08-Apr-2026 18:41:28.184 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\conf\logging.properties
+08-Apr-2026 18:41:28.185 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+08-Apr-2026 18:41:28.187 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+08-Apr-2026 18:41:28.188 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+08-Apr-2026 18:41:28.190 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+08-Apr-2026 18:41:28.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+08-Apr-2026 18:41:28.196 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115
+08-Apr-2026 18:41:28.198 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115
+08-Apr-2026 18:41:28.199 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\temp
+08-Apr-2026 18:41:28.304 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.3.5] using APR version [1.7.6].
+08-Apr-2026 18:41:28.305 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+08-Apr-2026 18:41:28.306 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+08-Apr-2026 18:41:28.349 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.0.18 30 Sep 2025]
+08-Apr-2026 18:41:29.885 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8081"]
+08-Apr-2026 18:41:29.987 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [3073] milliseconds
+08-Apr-2026 18:41:30.141 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+08-Apr-2026 18:41:30.142 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.115]
+08-Apr-2026 18:41:30.406 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\BCCK_JAVANC_NETGAMER.war]
+08-Apr-2026 18:41:39.658 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+08-Apr-2026 18:41:39.845 WARNING [main] org.apache.catalina.filters.FilterBase.init The property [forceEncoding] is not defined for filters of type [org.apache.catalina.filters.SetCharacterEncodingFilter]
+08-Apr-2026 18:41:39.885 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\BCCK_JAVANC_NETGAMER.war] has finished in [9,472] ms
+08-Apr-2026 18:41:39.888 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\docs]
+08-Apr-2026 18:41:39.981 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\docs] has finished in [93] ms
+08-Apr-2026 18:41:39.985 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\examples]
+08-Apr-2026 18:41:43.686 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\examples] has finished in [3,700] ms
+08-Apr-2026 18:41:43.688 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\host-manager]
+08-Apr-2026 18:41:43.780 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\host-manager] has finished in [92] ms
+08-Apr-2026 18:41:43.781 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\manager]
+08-Apr-2026 18:41:43.845 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\manager] has finished in [65] ms
+08-Apr-2026 18:41:43.847 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\ROOT]
+08-Apr-2026 18:41:43.904 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\ROOT] has finished in [56] ms
+08-Apr-2026 18:41:43.923 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8081"]
+08-Apr-2026 18:41:44.039 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [14035] milliseconds
+08-Apr-2026 18:45:32.530 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.115
+08-Apr-2026 18:45:32.572 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 21 2026 08:17:26 UTC
+08-Apr-2026 18:45:32.573 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.115.0
+08-Apr-2026 18:45:32.574 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 10
+08-Apr-2026 18:45:32.574 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+08-Apr-2026 18:45:32.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+08-Apr-2026 18:45:32.578 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             D:\java
+08-Apr-2026 18:45:32.589 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.8+9-LTS
+08-Apr-2026 18:45:32.590 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+08-Apr-2026 18:45:32.594 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115
+08-Apr-2026 18:45:32.594 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115
+08-Apr-2026 18:45:32.606 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+08-Apr-2026 18:45:32.607 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+08-Apr-2026 18:45:32.610 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+08-Apr-2026 18:45:32.611 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+08-Apr-2026 18:45:32.612 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+08-Apr-2026 18:45:32.613 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+08-Apr-2026 18:45:32.618 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+08-Apr-2026 18:45:32.623 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\conf\logging.properties
+08-Apr-2026 18:45:32.628 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+08-Apr-2026 18:45:32.629 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+08-Apr-2026 18:45:32.630 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+08-Apr-2026 18:45:32.634 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+08-Apr-2026 18:45:32.635 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+08-Apr-2026 18:45:32.638 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115
+08-Apr-2026 18:45:32.640 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115
+08-Apr-2026 18:45:32.643 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\temp
+08-Apr-2026 18:45:32.657 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.3.5] using APR version [1.7.6].
+08-Apr-2026 18:45:32.660 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+08-Apr-2026 18:45:32.661 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+08-Apr-2026 18:45:32.701 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.0.18 30 Sep 2025]
+08-Apr-2026 18:45:38.041 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8081"]
+08-Apr-2026 18:45:38.215 SEVERE [main] org.apache.catalina.util.LifecycleBase.handleSubClassException Failed to initialize component [Connector["http-nio-8081"]]
+	org.apache.catalina.LifecycleException: Protocol handler initialization failed
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1084)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardService.initInternal(StandardService.java:520)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:984)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:687)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:710)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:299)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:472)
+	Caused by: java.net.BindException: Address already in use: bind
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:565)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+		at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:296)
+		at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:251)
+		at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1497)
+		at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:1510)
+		at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:667)
+		at org.apache.coyote.http11.AbstractHttp11Protocol.init(AbstractHttp11Protocol.java:80)
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1082)
+		... 11 more
+08-Apr-2026 18:45:38.230 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [6805] milliseconds
+08-Apr-2026 18:45:38.475 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+08-Apr-2026 18:45:38.548 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.115]
+08-Apr-2026 18:45:38.719 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\BCCK_JAVANC_NETGAMER.war]
+08-Apr-2026 18:46:02.486 SEVERE [main] org.apache.catalina.startup.HostConfig.deployWAR Error deploying web application archive [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\BCCK_JAVANC_NETGAMER.war]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:600)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:569)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:608)
+		at org.apache.catalina.startup.HostConfig.deployWAR(HostConfig.java:1010)
+		at org.apache.catalina.startup.HostConfig$DeployWar.run(HostConfig.java:1858)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:82)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+		at org.apache.catalina.startup.HostConfig.deployWARs(HostConfig.java:814)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:465)
+		at org.apache.catalina.startup.HostConfig.start(HostConfig.java:1576)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:309)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:109)
+		at org.apache.catalina.util.LifecycleBase.setStateInternal(LifecycleBase.java:389)
+		at org.apache.catalina.util.LifecycleBase.setState(LifecycleBase.java:336)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:774)
+		at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:726)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1201)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1191)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:82)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:747)
+		at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:209)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.StandardService.startInternal(StandardService.java:410)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:872)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:736)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:342)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/BCCK_JAVANC_NETGAMER]]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:404)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:179)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:597)
+		... 35 more
+	Caused by: java.lang.NoClassDefFoundError: org/apache/poi/ss/usermodel/Font
+		at java.base/java.lang.Class.getDeclaredFields0(Native Method)
+		at java.base/java.lang.Class.privateGetDeclaredFields(Class.java:3473)
+		at java.base/java.lang.Class.getDeclaredFields(Class.java:2542)
+		at org.apache.catalina.util.Introspection.getDeclaredFields(Introspection.java:90)
+		at org.apache.catalina.startup.WebAnnotationSet.loadFieldsAnnotation(WebAnnotationSet.java:197)
+		at org.apache.catalina.startup.WebAnnotationSet.loadApplicationServletAnnotations(WebAnnotationSet.java:136)
+		at org.apache.catalina.startup.WebAnnotationSet.loadApplicationAnnotations(WebAnnotationSet.java:68)
+		at org.apache.catalina.startup.ContextConfig.applicationAnnotationsConfig(ContextConfig.java:317)
+		at org.apache.catalina.startup.ContextConfig.configureStart(ContextConfig.java:974)
+		at org.apache.catalina.startup.ContextConfig.lifecycleEvent(ContextConfig.java:288)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:109)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4395)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		... 36 more
+	Caused by: java.lang.ClassNotFoundException: org.apache.poi.ss.usermodel.Font
+		at org.apache.catalina.loader.WebappClassLoaderBase.loadClass(WebappClassLoaderBase.java:1351)
+		at org.apache.catalina.loader.WebappClassLoaderBase.loadClass(WebappClassLoaderBase.java:1160)
+		... 49 more
+08-Apr-2026 18:46:02.511 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\BCCK_JAVANC_NETGAMER.war] has finished in [23,791] ms
+08-Apr-2026 18:46:02.774 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\docs]
+08-Apr-2026 18:46:05.026 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\docs] has finished in [2,252] ms
+08-Apr-2026 18:46:05.903 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\examples]
+08-Apr-2026 18:46:09.869 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\examples] has finished in [3,966] ms
+08-Apr-2026 18:46:09.875 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\host-manager]
+08-Apr-2026 18:46:10.254 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\host-manager] has finished in [378] ms
+08-Apr-2026 18:46:10.277 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\manager]
+08-Apr-2026 18:46:10.567 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\manager] has finished in [291] ms
+08-Apr-2026 18:46:10.574 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\ROOT]
+08-Apr-2026 18:46:11.245 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\ROOT] has finished in [668] ms
+08-Apr-2026 18:46:11.272 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [33032] milliseconds
+08-Apr-2026 18:47:08.036 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.115
+08-Apr-2026 18:47:08.049 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 21 2026 08:17:26 UTC
+08-Apr-2026 18:47:08.053 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.115.0
+08-Apr-2026 18:47:08.054 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 10
+08-Apr-2026 18:47:08.055 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+08-Apr-2026 18:47:08.055 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+08-Apr-2026 18:47:08.059 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             D:\java
+08-Apr-2026 18:47:08.060 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.8+9-LTS
+08-Apr-2026 18:47:08.060 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+08-Apr-2026 18:47:08.065 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115
+08-Apr-2026 18:47:08.069 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115
+08-Apr-2026 18:47:08.085 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+08-Apr-2026 18:47:08.087 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+08-Apr-2026 18:47:08.088 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+08-Apr-2026 18:47:08.090 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+08-Apr-2026 18:47:08.092 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+08-Apr-2026 18:47:08.094 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+08-Apr-2026 18:47:08.094 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+08-Apr-2026 18:47:08.095 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\conf\logging.properties
+08-Apr-2026 18:47:08.096 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+08-Apr-2026 18:47:08.099 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+08-Apr-2026 18:47:08.101 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+08-Apr-2026 18:47:08.102 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+08-Apr-2026 18:47:08.104 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+08-Apr-2026 18:47:08.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115
+08-Apr-2026 18:47:08.106 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115
+08-Apr-2026 18:47:08.108 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\temp
+08-Apr-2026 18:47:08.119 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.3.5] using APR version [1.7.6].
+08-Apr-2026 18:47:08.119 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+08-Apr-2026 18:47:08.120 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+08-Apr-2026 18:47:08.140 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.0.18 30 Sep 2025]
+08-Apr-2026 18:47:09.331 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8081"]
+08-Apr-2026 18:47:09.517 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [2024] milliseconds
+08-Apr-2026 18:47:09.794 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+08-Apr-2026 18:47:09.845 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.115]
+08-Apr-2026 18:47:09.955 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\BCCK_JAVANC_NETGAMER.war]
+08-Apr-2026 18:47:14.718 SEVERE [main] org.apache.catalina.startup.HostConfig.deployWAR Error deploying web application archive [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\BCCK_JAVANC_NETGAMER.war]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:600)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:569)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:608)
+		at org.apache.catalina.startup.HostConfig.deployWAR(HostConfig.java:1010)
+		at org.apache.catalina.startup.HostConfig$DeployWar.run(HostConfig.java:1858)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:82)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+		at org.apache.catalina.startup.HostConfig.deployWARs(HostConfig.java:814)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:465)
+		at org.apache.catalina.startup.HostConfig.start(HostConfig.java:1576)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:309)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:109)
+		at org.apache.catalina.util.LifecycleBase.setStateInternal(LifecycleBase.java:389)
+		at org.apache.catalina.util.LifecycleBase.setState(LifecycleBase.java:336)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:774)
+		at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:726)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1201)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1191)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:82)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:747)
+		at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:209)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.StandardService.startInternal(StandardService.java:410)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:872)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:736)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:342)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/BCCK_JAVANC_NETGAMER]]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:404)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:179)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:597)
+		... 35 more
+	Caused by: java.lang.NoClassDefFoundError: org/apache/poi/ss/usermodel/Font
+		at java.base/java.lang.Class.getDeclaredFields0(Native Method)
+		at java.base/java.lang.Class.privateGetDeclaredFields(Class.java:3473)
+		at java.base/java.lang.Class.getDeclaredFields(Class.java:2542)
+		at org.apache.catalina.util.Introspection.getDeclaredFields(Introspection.java:90)
+		at org.apache.catalina.startup.WebAnnotationSet.loadFieldsAnnotation(WebAnnotationSet.java:197)
+		at org.apache.catalina.startup.WebAnnotationSet.loadApplicationServletAnnotations(WebAnnotationSet.java:136)
+		at org.apache.catalina.startup.WebAnnotationSet.loadApplicationAnnotations(WebAnnotationSet.java:68)
+		at org.apache.catalina.startup.ContextConfig.applicationAnnotationsConfig(ContextConfig.java:317)
+		at org.apache.catalina.startup.ContextConfig.configureStart(ContextConfig.java:974)
+		at org.apache.catalina.startup.ContextConfig.lifecycleEvent(ContextConfig.java:288)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:109)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4395)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		... 36 more
+	Caused by: java.lang.ClassNotFoundException: org.apache.poi.ss.usermodel.Font
+		at org.apache.catalina.loader.WebappClassLoaderBase.loadClass(WebappClassLoaderBase.java:1351)
+		at org.apache.catalina.loader.WebappClassLoaderBase.loadClass(WebappClassLoaderBase.java:1160)
+		... 49 more
+08-Apr-2026 18:47:14.743 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\BCCK_JAVANC_NETGAMER.war] has finished in [4,783] ms
+08-Apr-2026 18:47:14.748 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\docs]
+08-Apr-2026 18:47:15.267 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\docs] has finished in [518] ms
+08-Apr-2026 18:47:15.273 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\examples]
+08-Apr-2026 18:47:16.548 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\examples] has finished in [1,275] ms
+08-Apr-2026 18:47:16.549 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\host-manager]
+08-Apr-2026 18:47:16.740 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\host-manager] has finished in [191] ms
+08-Apr-2026 18:47:16.749 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\manager]
+08-Apr-2026 18:47:16.904 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\manager] has finished in [153] ms
+08-Apr-2026 18:47:16.910 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\ROOT]
+08-Apr-2026 18:47:16.985 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\ROOT] has finished in [74] ms
+08-Apr-2026 18:47:16.999 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8081"]
+08-Apr-2026 18:47:17.065 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [7533] milliseconds
+08-Apr-2026 18:47:17.147 SEVERE [main] org.apache.catalina.core.StandardServer.await Failed to create server shutdown socket on address [localhost] and port [8006] (base port [8006] and offset [0])
+	java.net.BindException: Address already in use: bind
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:565)
+		at java.base/sun.nio.ch.Net.bind(Net.java:554)
+		at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:636)
+		at java.base/java.net.ServerSocket.bind(ServerSocket.java:391)
+		at java.base/java.net.ServerSocket.<init>(ServerSocket.java:278)
+		at org.apache.catalina.core.StandardServer.await(StandardServer.java:535)
+		at org.apache.catalina.startup.Catalina.await(Catalina.java:826)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:774)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:342)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+08-Apr-2026 18:47:17.162 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8081"]
+08-Apr-2026 18:47:17.182 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+08-Apr-2026 18:47:17.312 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8081"]
+08-Apr-2026 18:47:17.335 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8081"]
+08-Apr-2026 18:51:07.662 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.115
+08-Apr-2026 18:51:07.677 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 21 2026 08:17:26 UTC
+08-Apr-2026 18:51:07.680 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.115.0
+08-Apr-2026 18:51:07.711 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 10
+08-Apr-2026 18:51:07.712 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+08-Apr-2026 18:51:07.713 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+08-Apr-2026 18:51:07.715 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             D:\java
+08-Apr-2026 18:51:07.716 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.8+9-LTS
+08-Apr-2026 18:51:07.717 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+08-Apr-2026 18:51:07.717 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115
+08-Apr-2026 18:51:07.717 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115
+08-Apr-2026 18:51:07.719 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+08-Apr-2026 18:51:07.720 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+08-Apr-2026 18:51:07.720 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+08-Apr-2026 18:51:07.720 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+08-Apr-2026 18:51:07.721 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+08-Apr-2026 18:51:07.722 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+08-Apr-2026 18:51:07.723 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+08-Apr-2026 18:51:07.724 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\conf\logging.properties
+08-Apr-2026 18:51:07.724 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+08-Apr-2026 18:51:07.725 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+08-Apr-2026 18:51:07.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+08-Apr-2026 18:51:07.727 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+08-Apr-2026 18:51:07.729 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+08-Apr-2026 18:51:07.729 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115
+08-Apr-2026 18:51:07.729 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115
+08-Apr-2026 18:51:07.731 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\temp
+08-Apr-2026 18:51:07.738 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.3.5] using APR version [1.7.6].
+08-Apr-2026 18:51:07.739 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+08-Apr-2026 18:51:07.739 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+08-Apr-2026 18:51:07.753 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.0.18 30 Sep 2025]
+08-Apr-2026 18:51:09.109 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8081"]
+08-Apr-2026 18:51:09.186 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [2147] milliseconds
+08-Apr-2026 18:51:09.286 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+08-Apr-2026 18:51:09.286 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.115]
+08-Apr-2026 18:51:09.312 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\BCCK_JAVANC_NETGAMER]
+08-Apr-2026 18:51:15.388 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+08-Apr-2026 18:51:15.981 WARNING [main] org.apache.catalina.filters.FilterBase.init The property [forceEncoding] is not defined for filters of type [org.apache.catalina.filters.SetCharacterEncodingFilter]
+08-Apr-2026 18:51:16.017 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\BCCK_JAVANC_NETGAMER] has finished in [6,704] ms
+08-Apr-2026 18:51:16.020 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\docs]
+08-Apr-2026 18:51:16.091 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\docs] has finished in [71] ms
+08-Apr-2026 18:51:16.098 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\examples]
+08-Apr-2026 18:51:17.892 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\examples] has finished in [1,793] ms
+08-Apr-2026 18:51:17.896 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\host-manager]
+08-Apr-2026 18:51:17.996 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\host-manager] has finished in [101] ms
+08-Apr-2026 18:51:17.999 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\manager]
+08-Apr-2026 18:51:18.101 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\manager] has finished in [102] ms
+08-Apr-2026 18:51:18.104 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\ROOT]
+08-Apr-2026 18:51:18.172 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\BCCK_JAVANC_NETGAMER\tools\apache-tomcat-9.0.115\webapps\ROOT] has finished in [68] ms
+08-Apr-2026 18:51:18.183 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8081"]
+08-Apr-2026 18:51:18.236 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [9045] milliseconds
+08-Apr-2026 18:58:38.893 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+08-Apr-2026 18:58:38.923 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8081"]
+08-Apr-2026 18:58:38.935 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+08-Apr-2026 18:58:39.107 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [BCCK_JAVANC_NETGAMER] registered the JDBC driver [com.microsoft.sqlserver.jdbc.SQLServerDriver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+08-Apr-2026 18:58:39.135 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8081"]
+08-Apr-2026 18:58:39.156 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8081"]
